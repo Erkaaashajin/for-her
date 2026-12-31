@@ -1,0 +1,85 @@
+body {
+  background: radial-gradient(ellipse at top, #2e211a, #17120f 65%) #17120f;
+  min-height: 100vh;
+  margin: 0;
+  padding: 1px 0;
+  color: #e6d8b8;
+  font-family: var(--fell), serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  font-family: var(--script), cursive;
+  font-size: 56px;
+}
+
+h2 {
+  margin-top: 60px;
+  color: #b8954f;
+}
+
+.flowers {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 30px 0;
+}
+
+/* wax seal */
+.seal {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #8e2c37, #5c1a22 70%);
+  color: #e6d8b8;
+  border: 3px solid #5c1a22;
+  font-family: var(--script), cursive;
+  font-size: 40px;
+  cursor: pointer;
+}
+
+.paper {
+  background: #e6d8b8;
+  color: #2b1d14;
+  padding: 25px;
+  text-align: left;
+  white-space: pre-wrap;
+}
+
+details {
+  border: 1px solid #b8954f;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+
+summary {
+  cursor: pointer;
+}
+
+.word {
+  border-bottom: 1px dashed #b8954f;
+  padding-bottom: 10px;
+}
+
+input,
+textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px;
+  background: #e6d8b8;
+  font-family: inherit;
+}
+
+.word b {
+  color: #a8535a;
+}
